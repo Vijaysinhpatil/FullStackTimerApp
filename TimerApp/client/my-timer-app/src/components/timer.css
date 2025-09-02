@@ -1,0 +1,19 @@
+.timer-app {
+  text-align: center;
+  max-width: 300px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.timer-display {
+  font-size: 3em;
+  margin: 20px 0;
+  font-family: monospace;
+}
+
+.timer-controls button {
+  margin: 0 10px;
+  padding: 8px 16px;
+  font-size: 1em;
+  cursor: pointer;
+}
